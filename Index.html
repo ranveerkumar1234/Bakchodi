@@ -1,0 +1,119 @@
+<meta name='viewport' content='width=device-width, initial-scale=1'/><!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Bakchodi Website</title>
+  <h6>v1.1.0</h6>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: linear-gradient(135deg, #ff7eb3, #65d6ce);
+      color: white;
+      text-align: center;
+      padding: 40px;
+    }
+    h1 {
+      font-size: 2.5em;
+      margin-bottom: 20px;
+      text-shadow: 2px 2px 8px rgba(0,0,0,0.3);
+    }
+    .box {
+      background: rgba(0,0,0,0.3);
+      border-radius: 20px;
+      padding: 20px;
+      max-width: 600px;
+      margin: auto;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.4);
+    }
+    button {
+      background: #fff;
+      color: #333;
+      border: none;
+      padding: 12px 20px;
+      border-radius: 10px;
+      margin-top: 20px;
+      font-size: 1em;
+      cursor: pointer;
+      transition: 0.2s;
+    }
+    button:hover {
+      background: #ffefba;
+      transform: scale(1.05);
+    }
+    p {
+      font-size: 1.3em;
+      margin: 20px 0;
+    }
+  </style>
+</head>
+<body>
+  <h1>🤪 Welcome to Bakchodi Central 🤪</h1>
+  <div class="box">
+    <p id="line">Click the button for bakchodi!</p>
+    <button onclick="generate()">Generate Bakchodi</button>
+  </div>
+
+  <script>
+    const lines = [
+      "Aaj ka din sirf bakchodi ke naam! 😂",
+      "Bhai, zindagi ek bakchodi hai, enjoy karo! 😎",
+      "Chai kam, bakchodi zyada ☕🔥",
+      "Tum socho, main bakchodi karta hoon! 🤯",
+      "Kal kare so aaj kar, aur aaj ki bakchodi abhi kar! 💥",
+      "Bakchodi without reason is the best season 🌈",
+      "Full masti, full bakchodi, tension zero! 🥳",
+      "Bhai, kal raat tu kitni baje tak online tha? 😂",
+      "Aaj ka din kaunsa excuse banayega? 🤔",
+      "Tere bag mein hamesha kya faltu cheez hoti hai? 🎒",
+      "Kabhi bina wajah 2 ghante tak hasaa hai kya? 😆",
+      "Agar tereko free mein ek gaali trademark karni ho, kaunsi karega? 🤬",
+      "Tu exam mein pehli bakchodi kya karta hai? 📚",
+      "Ek din ke liye agar tu neta ban gaya toh pehli bakchodi kya karega? 🏛️",
+      "Kabhi teacher ko 'bhai' bola hai kya? 😜",
+      "Sabse bakchod idea kab aaya tha tereko? 💡",
+      "Agar zindagi mein rewind button hota toh pehli galti kya sudharta? ⏪",
+      "Tere dost ki sabse ulti harkat kya thi? 🤯",
+      "Aaj khane mein kya bakchodi chal rahi hai? 🍕",
+      "Agar aliens aaye toh unse pehla sawal kya puchhega? 👽",
+      "Tu kabhi class bunk karke kya bakchodi kiya hai? 🏃‍♂️",
+      "Sabse badi pappi wali harkat kab ki thi? 😘",
+      "Agar tu game character hota toh special move kya hota? 🎮",
+      "Bina wajah paise udaane ka sabse bada scene kab tha? 💸",
+      "Kisi dost ki bakchodi dekh ke tu kab zameen pe gir gaya tha? 🤣",
+      "Kabhi apne hi joke pe tu raat bhar hasta raha hai kya? 🌙",
+      "Agar tu ek din ke liye teacher hota, pehla rule kya banata? 🧑‍🏫"
+     ];
+    function generate() {
+      const random = lines[Math.floor(Math.random() * lines.length)];
+      document.getElementById("line").textContent = random;
+    }
+  </script>
+</body>
+</html><script>const bakchodiQs = [
+      "Bhai, kal raat tu kitni baje tak online tha? 😂",
+      "Aaj ka din kaunsa excuse banayega? 🤔",
+      "Tere bag mein hamesha kya faltu cheez hoti hai? 🎒",
+      "Kabhi bina wajah 2 ghante tak hasaa hai kya? 😆",
+      "Agar tereko free mein ek gaali trademark karni ho, kaunsi karega? 🤬",
+      "Tu exam mein pehli bakchodi kya karta hai? 📚",
+      "Ek din ke liye agar tu neta ban gaya toh pehli bakchodi kya karega? 🏛️",
+      "Kabhi teacher ko 'bhai' bola hai kya? 😜",
+      "Sabse bakchod idea kab aaya tha tereko? 💡",
+      "Agar zindagi mein rewind button hota toh pehli galti kya sudharta? ⏪",
+      "Tere dost ki sabse ulti harkat kya thi? 🤯",
+      "Aaj khane mein kya bakchodi chal rahi hai? 🍕",
+      "Agar aliens aaye toh unse pehla sawal kya puchhega? 👽",
+      "Tu kabhi class bunk karke kya bakchodi kiya hai? 🏃‍♂️",
+      "Sabse badi pappi wali harkat kab ki thi? 😘",
+      "Agar tu game character hota toh special move kya hota? 🎮",
+      "Bina wajah paise udaane ka sabse bada scene kab tha? 💸",
+      "Kisi dost ki bakchodi dekh ke tu kab zameen pe gir gaya tha? 🤣",
+      "Kabhi apne hi joke pe tu raat bhar hasta raha hai kya? 🌙",
+      "Agar tu ek din ke liye teacher hota, pehla rule kya banata? 🧑‍🏫"
+    ];
+
+    function askBakchodi(){
+      const q = bakchodiQs[Math.floor(Math.random()*bakchodiQs.length)];
+      document.getElementById("bq").textContent = q;
+    }</script>
